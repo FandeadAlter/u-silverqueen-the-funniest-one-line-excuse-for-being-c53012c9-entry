@@ -45,3 +45,19 @@ set, but the laugh is gentler and flood excuses are a known genre.
 A. In a 286-entry field of traffic, alarms and cats, the wedding shortcut
 with a rendang obligation is the line a manager remembers and keeps.
 Title carries the hook without spoiling the line: "A Shortcut With Catering".
+
+## Revision pass
+
+Critique of A (122 chars): double possessive ("driver's shortcut… his
+cousin's") and an inanimate subject ("shortcut went") slow the setup and
+blur the motion; the "felt illegal" final-word twist is the keeper.
+Variants scored W/B/V/U: auntie-enforcer 4/4/5/4 (causal gap fixed, twist
+lost); "took a shortcut through" 5/4/5/4; "basically illegal" 4/3/4/4
+(hedged); parking-ticket simile 5/3/5/3 (competing second joke);
+"Nobody leaves… Nobody." 4/3/4/3 (two sentences); "cut through" 5/4/5/5.
+
+Adopted: "Sorry I'm late — my ojek driver cut through his cousin's
+wedding, and leaving before the rendang felt illegal." (110 chars)
+Active verb, bike-through-the-wedding visual, no double possessive, twist
+lands earlier; the title still carries "shortcut". `main.py` also gained a
+self-check asserting the single-line, 1-140 character gate before writing.
